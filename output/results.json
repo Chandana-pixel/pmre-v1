@@ -1,0 +1,22 @@
+{
+    "image": "data/wall1.jpg",
+    "wall_dimensions_mm": {
+        "width": 3329,
+        "height": 2495
+    },
+    "segments": [
+        {
+            "name": "full_wall_width",
+            "p1": [
+                0,
+                1511
+            ],
+            "p2": [
+                4030,
+                1511
+            ],
+            "distance_mm": 3327.145263671875
+        }
+    ],
+    "rectified_image_path": "output/wall1_rectified.jpg"
+}
