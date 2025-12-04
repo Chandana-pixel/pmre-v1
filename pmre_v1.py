@@ -21,11 +21,7 @@ class PlanarMetricRectifier:
     def compute_homography(self):
         """
         Computes the homography matrix that rectifies the wall.
-        """
-        def compute_homography(self):
-        """
-        Computes the homography matrix that rectifies the wall.
-
+        
         Assumes corners are given in this order:
         top-left, top-right, bottom-right, bottom-left.
         """
@@ -60,11 +56,8 @@ class PlanarMetricRectifier:
 
     def apply_rectification(self):
         """
-        Applies the homography to produce the flattened image.
-        """
-        def apply_rectification(self):
-        """
         Applies the homography to produce the flattened (rectified) image.
+        
         """
         if self.H is None:
             raise ValueError("Homography has not been computed. Call compute_homography() first.")
@@ -81,10 +74,6 @@ class PlanarMetricRectifier:
         return self.rectified_image
 
     def set_scale(self, real_width_mm, real_height_mm):
-        """
-        Computes pixel-to-mm scale after rectification.
-        """
-        def set_scale(self, real_width_mm, real_height_mm):
         """
         Computes pixel-to-mm scale after rectification.
 
@@ -110,10 +99,6 @@ class PlanarMetricRectifier:
 
     def measure_distance(self, p1, p2):
         """
-        Measures real distance (mm) between two rectified points.
-        """
-        def measure_distance(self, p1, p2):
-        """
         Measures real distance (in millimeters) between two points
         in the rectified image.
 
@@ -133,9 +118,8 @@ class PlanarMetricRectifier:
         real_distance_mm = pixel_distance * self.scale
 
         return real_distance_mm
-if __name__ == "__main__":
-    import cv2
 
+if __name__ == "__main__":
     # Example: load an image
     image_path = "data/wall1.jpg"   # you will replace this with the real file name
     image = cv2.imread(image_path)
@@ -161,4 +145,4 @@ if __name__ == "__main__":
         # Save rectified output
         cv2.imwrite("output/rectified_example.jpg", rectified)
 
-        print("Rectification complete. Saved to output/rectified_example.jpg")
+        print("Rectification complete. Saved to output/rectified_example.jpg") 
